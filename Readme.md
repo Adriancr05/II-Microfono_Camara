@@ -6,8 +6,6 @@
 **Curso:** 2026/2027  
 **Fecha:** 27 de noviembre de 2026
 
----
-
 ## Índice
 
 1. [Descripción](#descripción)
@@ -20,8 +18,6 @@
 8. [Ejercicio 5 - Captura de fotogramas](#ejercicio-5---captura-de-fotogramas)
 9. [Controles](#controles)
 10. [Recursos utilizados](#recursos-utilizados)
-
----
 
 ## Descripción
 
@@ -63,8 +59,6 @@ Screenshots/       Fotogramas capturados con la webcam (ejercicio 5)
 | `Recorder.cs` | Graba el micrófono y lo reproduce por el `AudioSource` de los altavoces. |
 | `TV.cs` | Muestra la webcam en la pantalla de la televisión y guarda fotogramas en PNG. |
 
----
-
 ## Ejercicio 1 - Sonidos en la escena de los guerreros
 
 > *Utilizar la escena de los guerreros y activar la reproducción de alguno de los sonidos de la carpeta adjunta cuando un guerrero alcanza algún objetivo.*
@@ -85,8 +79,6 @@ Los clips se asignan desde el Inspector arrastrando los assets de `Assets/Sounds
 
 **Demostración:** [`Clips/exercise_1.mp4`](Clips/exercise_1.mp4)
 
----
-
 ## Ejercicio 2 - Reproducir el micrófono por los altavoces
 
 > *Crear una escena en un espacio abierto con una pantalla central y altavoces que, al pulsar la tecla R, reproduzcan el sonido que se obtenga por el micrófono.*
@@ -105,8 +97,6 @@ Funcionamiento de `Recorder.cs`:
 Parámetros configurables desde el Inspector: `microphoneIndex`, `recordSeconds` (duración máxima, 10 s), `frequency` y `liveMode`.
 
 **Demostración:** [`Clips/exercise_2.mp4`](Clips/exercise_2.mp4)
-
----
 
 ## Ejercicio 3 - Mostrar la cámara en la pantalla
 
@@ -155,8 +145,6 @@ La ruta completa de cada fotograma guardado se muestra en la consola.
 | ![Captura 3](Screenshots/3.png) | ![Captura 4](Screenshots/4.png) |
 
 **Demostración de los ejercicios 3, 4 y 5:** [`Clips/exercise_345.mp4`](Clips/exercise_345.mp4)
-
----
 
 ## Controles
 
